@@ -1,27 +1,84 @@
-# Dashboard Analisis Klasifikasi Emosi PRDECT-ID
+# Emotion Analytics Dashboard — PRDECT-ID
 
-Dashboard Streamlit untuk visualisasi dan evaluasi hasil eksperimen klasifikasi emosi.
+Dashboard interaktif berbasis **Streamlit** untuk menganalisis dan membandingkan hasil klasifikasi emosi pada ulasan produk berbahasa Indonesia menggunakan Large Language Models (LLMs).
 
-## Struktur folder
+## Models
 
-```text
-streamlit_prdect_dashboard_pink/
-├── app.py
-├── requirements.txt
-└── data/
-    └── llm_emotion_predictions.csv
+Eksperimen menggunakan tiga model bahasa:
+
+- Qwen2.5-7B
+- Mistral-7B-v0.3
+- DeepSeek-LLM-7B-Chat
+
+## Prompting Scenarios
+
+Terdapat tiga skenario prompting yang dibandingkan:
+
+1. **Zero-shot**
+2. **Few-shot**
+3. **Dynamic Retrieval + Constrained Label Scoring**
+
+## Emotion Categories
+
+Klasifikasi mencakup lima kategori emosi:
+
+- Anger
+- Fear
+- Happy
+- Love
+- Sadness
+
+## Evaluation
+
+Evaluasi performa model menggunakan:
+
+- Accuracy
+- Macro Precision
+- Macro Recall
+- Macro F1-Score
+- Inference Time
+- Confusion Matrix
+- Classification Report
+
+## Dashboard Features
+
+Dashboard menyediakan lima halaman utama:
+
+- **Overview** — Gambaran umum penelitian dan eksperimen.
+- **Perbandingan Model** — Perbandingan performa model berdasarkan skenario dan metrik.
+- **Evaluasi Detail** — Confusion matrix dan classification report.
+- **Hasil Prediksi** — Contoh hasil klasifikasi emosi.
+- **Ringkasan** — Rangkuman hasil eksperimen dalam tabel dan grafik.
+
+## Technologies
+
+Python, Streamlit, Pandas, NumPy, Plotly, and Scikit-learn.
+
+## Run Locally
+
+Clone repository:
+
+```bash
+git clone https://github.com/dhifasalsa/emotion-analytics.git
+cd emotion-analytics
 ```
 
-Letakkan file `llm_emotion_predictions.csv` yang benar ke dalam folder `data`.
-Dashboard membaca file tersebut secara otomatis. Tidak ada fitur upload CSV dan dashboard tidak menjalankan training maupun inferensi ulang.
-
-## Menjalankan dashboard
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Run dashboard:
+
+```bash
 streamlit run app.py
 ```
 
-## Catatan
+## Live Dashboard
 
-CSV harus memuat kolom `model`, `model_id`, `prompting`, `text`, `true_label`, `predicted_label`, dan `seconds`.
+[Open Emotion Analytics Dashboard](MASUKKAN_URL_STREAMLIT_KAMU)
+
+---
+
+**Repository:** https://github.com/dhifasalsa/emotion-analytics
