@@ -80,5 +80,7 @@ streamlit run app.py
 [Open Emotion Analytics Dashboard](https://emotion-analytics-prdect.streamlit.app/)
 
 ---
+**Author:** [Nadhifa Fairuz S - 2023_003](https://github.com/dhifasalsa)
+[Elsa Dewi R.s - _2023-011](https://github.com/Soncielblue).
 
 **Repository:** https://github.com/dhifasalsa/emotion-analytics
