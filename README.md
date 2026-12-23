@@ -77,7 +77,7 @@ streamlit run app.py
 
 ## Live Dashboard
 
-[Open Emotion Analytics Dashboard](MASUKKAN_URL_STREAMLIT_KAMU)
+[Open Emotion Analytics Dashboard](https://emotion-analytics-prdect.streamlit.app/)
 
 ---
 
